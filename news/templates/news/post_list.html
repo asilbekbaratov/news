@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Markaziy do'kon</title>
+</head>
+<body>
+
+    <h1>Barcha yangi mahsulotlar </h1>
+
+    {% for post in posts %}
+        <h2>{{ aksiyalar }}</h2>
+
+        <p>{{ bo'lib to'lash }}</p>
+
+        <a href="/posts/{{ post.id }}/">
+            Batafsil
+        </a>
+    {% endfor %}
+
+</body>
+</html>
